@@ -1,0 +1,33 @@
+{
+    "id": "eedali-emoji-picker",
+    "name": "Emoji Picker",
+    "version": "1.0.1",
+    "description": "Quickly search, colorize and copy emojis.",
+    "author": "KoBar Team",
+    "isBeta": true,
+    "entry": "index.js",
+    "image": "https://i.ibb.co/qMBTZYFs/st-small-507x507-pad-600x600-f8f8f8.jpg",
+    "storeImage": [
+        "https://i.ibb.co/qMBTZYFs/st-small-507x507-pad-600x600-f8f8f8.jpg",
+        "https://picsum.photos/600/400?1",
+        "https://picsum.photos/600/400?2"
+    ],
+    "categories": [
+        "Tools",
+        "Utility"
+    ],
+    "versionNote": "Initial commit",
+    "githubRepo": "eedali/EmojiPicker-plugin",
+    "languages": [
+        "en",
+        "tr",
+        "de",
+        "ar",
+        "zh",
+        "fr",
+        "hi",
+        "es",
+        "ja",
+        "ru"
+    ]
+}
