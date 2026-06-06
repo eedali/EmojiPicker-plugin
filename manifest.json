@@ -6,11 +6,9 @@
     "author": "KoBar Team",
     "isBeta": true,
     "entry": "index.js",
-    "image": "https://i.ibb.co/qMBTZYFs/st-small-507x507-pad-600x600-f8f8f8.jpg",
+    "image": "https://raw.githubusercontent.com/eedali/EmojiPicker-plugin/main/store_image.png",
     "storeImage": [
-        "https://i.ibb.co/qMBTZYFs/st-small-507x507-pad-600x600-f8f8f8.jpg",
-        "https://picsum.photos/600/400?1",
-        "https://picsum.photos/600/400?2"
+        "https://raw.githubusercontent.com/eedali/EmojiPicker-plugin/main/screenshot.png"
     ],
     "categories": [
         "Tools",
