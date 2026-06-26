@@ -6,6 +6,7 @@
     "author": "KoBar Team",
     "isBeta": true,
     "entry": "index.js",
+    "icon": "emoji_emotions",
     "image": "https://raw.githubusercontent.com/eedali/EmojiPicker-plugin/main/store_image.png",
     "storeImage": [
         "https://raw.githubusercontent.com/eedali/EmojiPicker-plugin/main/screenshot.png"
